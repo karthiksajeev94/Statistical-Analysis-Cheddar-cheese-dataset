@@ -1,0 +1,103 @@
+                                 Problem 2 - Selection of best model using Cp criterion                                1
+                                                                                   20:22 Monday, December 14, 2026
+                                                 Sandesh George Oommen
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: taste                                                
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                                 C(p) Selection Method       
+
+                                          Number in Model      C(p)  R-Square
+                                          ---------------  --------  --------
+                                                        2    2.0054    0.6517
+                                                        3    4.0000    0.6518
+                                                        1    6.0189    0.5712
+                                                        2    7.1964    0.5822
+                                                        1   11.6346    0.4959
+                                                        2   11.8182    0.5203
+                                                        1   26.1162    0.3020
+
+                                                  Parameter Estimates                        
+
+                           Number in Model  R-Square  Intercept    acetic       h2s    lactic
+                           ---------------  --------  ---------  --------  --------  --------
+                                         2    0.6517  -27.59182         .   3.94627  19.88720
+                                         3    0.6518  -28.87677   0.32774   3.91184  19.67054
+                                         1    0.5712   -9.78684         .   5.77609         .
+                                         2    0.5822  -26.93973   3.80120   5.14560         .
+                                         1    0.4959  -29.85883         .         .  37.71995
+                                         2    0.5203  -51.36603   5.57139         .  31.39229
+                                         1    0.3020  -61.49861  15.64777         .         .
+
+
+                              Problem 2 - Selection of best model using stepwise criterion                             2
+                                                                                   20:22 Monday, December 14, 2026
+                                                 Sandesh George Oommen
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: taste                                                
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                               Stepwise Selection: Step 1
+                               Variable h2s Entered: R-Square = 0.5712 and C(p) = 6.0189
+
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   1  4376.74585  4376.74585     37.29    <.0001
+                         Error                  28  3286.14082   117.36217                    
+                         Corrected Total        29  7662.88667                                
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            -9.78684         5.95791   316.68316      2.70    0.1116
+                     h2s                   5.77609         0.94585  4376.74585     37.29    <.0001
+
+                                            Bounds on condition number: 1, 1
+
+
+                                               Stepwise Selection: Step 2
+                              Variable lactic Entered: R-Square = 0.6517 and C(p) = 2.0054
+
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   2  4993.92131  2496.96066     25.26    <.0001
+                         Error                  27  2668.96535    98.85057                    
+                         Corrected Total        29  7662.88667                                
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept           -27.59182         8.98183   932.84720      9.44    0.0048
+                     h2s                   3.94627         1.13569  1193.52334     12.07    0.0017
+                     lactic               19.88720         7.95901   617.17546      6.24    0.0188
+
+                                       Bounds on condition number: 1.7117, 6.8468
+
+
+                          All variables left in the model are significant at the 0.1500 level.
+
+
+                     No other variable met the 0.1500 significance level for entry into the model.
+
+
+                                               Summary of Stepwise Selection                                                
+
+    Step  Variable Entered  Variable Removed  Number Vars In  Partial R-Square  Model R-Square      C(p)   F Value    Pr > F
+--------  ----------------  ----------------  --------------  ----------------  --------------  --------  --------  --------
+       1  h2s                                              1            0.5712          0.5712    6.0189     37.29    <.0001
+       2  lactic                                           2            0.0805          0.6517    2.0054      6.24    0.0188
+

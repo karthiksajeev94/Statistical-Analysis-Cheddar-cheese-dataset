@@ -1,0 +1,101 @@
+                                                   The Jenner System               20:22 Monday, December 14, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: taste                                                
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   3  4994.47558  1664.82519     16.22    <.0001
+                         Error                  26  2668.41109   102.63120                    
+                         Corrected Total        29  7662.88667                                
+
+                               Root MSE            10.13071    R-Square            0.6518
+                               Dependent Mean      24.53333    Adj R-Sq            0.6116
+                               Coeff Var           41.29364
+
+                                                  Parameter Estimates                                 
+
+                                       Parameter  Standard                                            
+                  Variable         DF   Estimate     Error   t Value  Pr > |t|   Type I SS  Type II SS
+                  ---------  --------  ---------  --------  --------  --------  ----------  ----------
+                  Intercept         1  -28.87677  19.73542     -1.46    0.1554       18057   219.72726
+                  lactic            1   19.67054   8.62905      2.28    0.0311  3800.39797   533.31727
+                  h2s               1    3.91184   1.24843      3.13    0.0042  1193.52334  1007.65809
+                  acetic            1    0.32774   4.45976      0.07    0.9420     0.55427     0.55427
+
+
+                                                   The Jenner System               20:22 Monday, December 14, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: taste                                                
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   3  4994.47558  1664.82519     16.22    <.0001
+                         Error                  26  2668.41109   102.63120                    
+                         Corrected Total        29  7662.88667                                
+
+                               Root MSE            10.13071    R-Square            0.6518
+                               Dependent Mean      24.53333    Adj R-Sq            0.6116
+                               Coeff Var           41.29364
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1  -28.87677  19.73542     -1.46    0.1554
+                              lactic            1   19.67054   8.62905      2.28    0.0311
+                              h2s               1    3.91184   1.24843      3.13    0.0042
+                              acetic            1    0.32774   4.45976      0.07    0.9420
+
+                               Test lacticonly: F Value = 5.8173, Num DF = 2, Den DF = 26 
+
+                              Source                   DF  Mean Square   F Value    Pr > F
+                              -----------------  --------  -----------  --------  --------
+                              Linear Hypothesis         2    597.03881      5.82    0.0082
+
+                                Test h2sonly: F Value = 3.0095, Num DF = 2, Den DF = 26   
+
+                              Source                   DF  Mean Square   F Value    Pr > F
+                              -----------------  --------  -----------  --------  --------
+                              Linear Hypothesis         2    308.86486      3.01    0.0667
+
+                              Test aceticonly: F Value = 13.0581, Num DF = 2, Den DF = 26 
+
+                              Source                   DF  Mean Square   F Value    Pr > F
+                              -----------------  --------  -----------  --------  --------
+                              Linear Hypothesis         2   1340.16703     13.06    0.0001
+
+                              Test lacticacetic: F Value = 9.8182, Num DF = 1, Den DF = 26
+
+                              Source                   DF  Mean Square   F Value    Pr > F
+                              -----------------  --------  -----------  --------  --------
+                              Linear Hypothesis         1   1007.65809      9.82    0.0042
+
+                               Test h2sacetic: F Value = 5.1964, Num DF = 1, Den DF = 26  
+
+                              Source                   DF  Mean Square   F Value    Pr > F
+                              -----------------  --------  -----------  --------  --------
+                              Linear Hypothesis         1    533.31727      5.20    0.0311
+
+                               Test lactich2s: F Value = 0.0054, Num DF = 1, Den DF = 26  
+
+                              Source                   DF  Mean Square   F Value    Pr > F
+                              -----------------  --------  -----------  --------  --------
+                              Linear Hypothesis         1      0.55427      0.01    0.9420
+

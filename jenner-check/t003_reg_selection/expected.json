@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-14T20:22:42.758368Z",
+  "_captured_run_id": "r_69fdd023b69a42df90e67c2d6929922f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.CHEESE has 30 observations and 5 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

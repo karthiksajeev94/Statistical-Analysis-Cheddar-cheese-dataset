@@ -1,0 +1,141 @@
+                                                   The Jenner System               20:22 Monday, December 14, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: taste                                                
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   3  4994.47558  1664.82519     16.22    <.0001
+                         Error                  26  2668.41109   102.63120                    
+                         Corrected Total        29  7662.88667                                
+
+                               Root MSE            10.13071    R-Square            0.6518
+                               Dependent Mean      24.53333    Adj R-Sq            0.6116
+                               Coeff Var           41.29364
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1  -28.87677  19.73542     -1.46    0.1554
+                              acetic            1    0.32774   4.45976      0.07    0.9420
+                              h2s               1    3.91184   1.24843      3.13    0.0042
+                              lactic            1   19.67054   8.62905      2.28    0.0311
+
+
+                                            Problem 3 - Histogram & QQ Plot        20:22 Monday, December 14, 2026     2
+                                                 Sandesh George Oommen
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  resid  (Residual)
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               2.0547E-14    Sum Observations     6.164E-13
+                            Std Deviation      9.59240196    Variance            92.0141754
+                            Skewness           0.49897005    Kurtosis            0.38499656
+                            Uncorrected SS     2668.41109    Corrected SS        2668.41109
+                            Coeff Variation    4.66862E16    Std Error Mean      1.75132498
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      0.00000     Std Deviation            9.59240
+                                 Median   -1.00879     Variance                92.01418
+                                 Mode       .          Range                   42.83939
+                                                       Interquartile Range     11.95553
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  1.17E-14    Pr > |t|    1.0000
+                                    Sign           M        -1    Pr >= |M|   0.8555
+                                    Signed Rank    S     -10.5    Pr >= |S|   0.8332
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.980212    Pr < W       0.8312
+                              Kolmogorov-Smirnov    D     0.097949    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.025884    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.184386    Pr > A-Sq   >0.2500
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                Level           Quantile
+
+                                                100% Max        25.44886
+                                                99%             25.44886
+                                                95%             15.65528
+                                                90%             12.23516
+                                                75% Q3           4.93590
+                                                50% Median      -1.00879
+                                                25% Q1          -7.01963
+                                                10%            -11.55916
+                                                5%             -14.19173
+                                                1%             -17.39054
+                                                0% Min         -17.39054
+
+
+                                                  Extreme Observations
+ 
+                                      ------Lowest------        ------Highest-----
+ 
+                                          Value      Obs            Value      Obs
+
+                                       -17.3905        8          9.96246        4
+                                       -14.1917       18         10.50755        1
+                                       -12.0607       28         13.96277        3
+                                       -11.0576       19         15.65528       12
+                                       -10.9615       30         25.44886       15
+
+
+
+
+      Fitted Normal Distribution for resid (Residual)
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        2.07E-14
+Std Dev     Sigma     9.592402
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.09794949   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.02588414   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq    0.18438556   Pr > A-Sq     >0.250
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0    -17.39054    -22.31526
+     5.0    -14.19173    -15.77810
+    10.0    -11.55916    -12.29316
+    25.0     -7.01963     -6.46998
+    50.0     -1.00879      0.00000
+    75.0      4.93590      6.46998
+    90.0     12.23516     12.29316
+    95.0     15.65528     15.77810
+    99.0     25.44886     22.31526
+

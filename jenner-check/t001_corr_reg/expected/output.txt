@@ -1,0 +1,151 @@
+                                                   The Jenner System               20:22 Monday, December 14, 2026     1
+
+                                                   The CORR Procedure
+
+                                    4  Variables:  taste    acetic   h2s      lactic
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     taste           30    24.53333    16.25538   736.00000     0.70000    57.20000
+                     acetic          30     5.49803     0.57088   164.94100     4.47700     6.45800
+                     h2s             30     5.94177     2.12688   178.25300     2.99600    10.19900
+                     lactic          30     1.44200     0.30349    43.26000     0.86000     2.01000
+
+
+                                        Pearson Correlation Coefficients, N = 30
+
+                                            taste        acetic           h2s        lactic
+
+                             taste        1.00000       0.54954       0.75575       0.70424
+                             acetic       0.54954       1.00000       0.61796       0.60378
+                             h2s          0.75575       0.61796       1.00000       0.64481
+                             lactic       0.70424       0.60378       0.64481       1.00000
+
+                                                   The Jenner System               20:22 Monday, December 14, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: taste                                                
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   1  2314.14151  2314.14151     12.11    0.0017
+                         Error                  28  5348.74515   191.02661                    
+                         Corrected Total        29  7662.88667                                
+
+                               Root MSE            13.82124    R-Square            0.3020
+                               Dependent Mean      24.53333    Adj R-Sq            0.2771
+                               Coeff Var           56.33657
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1  -61.49861  24.84638     -2.48    0.0196
+                              acetic            1   15.64777   4.49577      3.48    0.0017
+
+
+                                                   The Jenner System               20:22 Monday, December 14, 2026     3
+
+                                                   The REG Procedure
+                                                     Model: MODEL2                                                      
+                                               Dependent Variable: taste                                                
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   1  4376.74585  4376.74585     37.29    <.0001
+                         Error                  28  3286.14082   117.36217                    
+                         Corrected Total        29  7662.88667                                
+
+                               Root MSE            10.83338    R-Square            0.5712
+                               Dependent Mean      24.53333    Adj R-Sq            0.5558
+                               Coeff Var           44.15781
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1   -9.78684   5.95791     -1.64    0.1116
+                              h2s               1    5.77609   0.94585      6.11    <.0001
+
+
+                                                   The Jenner System               20:22 Monday, December 14, 2026     4
+
+                                                   The REG Procedure
+                                                     Model: MODEL3                                                      
+                                               Dependent Variable: taste                                                
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   1  3800.39797  3800.39797     27.55    <.0001
+                         Error                  28  3862.48870   137.94602                    
+                         Corrected Total        29  7662.88667                                
+
+                               Root MSE            11.74504    R-Square            0.4959
+                               Dependent Mean      24.53333    Adj R-Sq            0.4779
+                               Coeff Var           47.87381
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1  -29.85883  10.58232     -2.82    0.0087
+                              lactic            1   37.71995   7.18640      5.25    <.0001
+
+
+                                                   The Jenner System               20:22 Monday, December 14, 2026     5
+
+                                                   The REG Procedure
+                                                     Model: MODEL4                                                      
+                                               Dependent Variable: taste                                                
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   3  4994.47558  1664.82519     16.22    <.0001
+                         Error                  26  2668.41109   102.63120                    
+                         Corrected Total        29  7662.88667                                
+
+                               Root MSE            10.13071    R-Square            0.6518
+                               Dependent Mean      24.53333    Adj R-Sq            0.6116
+                               Coeff Var           41.29364
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1  -28.87677  19.73542     -1.46    0.1554
+                              acetic            1    0.32774   4.45976      0.07    0.9420
+                              h2s               1    3.91184   1.24843      3.13    0.0042
+                              lactic            1   19.67054   8.62905      2.28    0.0311
+

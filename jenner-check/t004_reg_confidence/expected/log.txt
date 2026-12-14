@@ -1,0 +1,37 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data cheese;
+5          input case taste acetic h2s lactic;
+6          cards;
+37         run;
+
+NOTE: The data set WORK.CHEESE has 30 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+38
+39         title1 'Problem 7 - Estimate of mean taste and 85% confidence interval';
+40         title2 'Sandesh George Oommen';
+41         proc reg data=cheese;
+42         model taste=h2s lactic/clb clm cli alpha=0.10;
+43         id h2s lactic;
+44         run;
+45
+46         proc reg data=cheese;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+47         model taste=h2s lactic/r partial influence tol vif;
+48         plot r.*(h2s lactic);
+49         run;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
