@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_reg_partial_tests",
+  "source_file": "Cheese Analysis.sas",
+  "source_blob_sha": "7d706a3507d812c253cc8837ab64b2416e2efe25",
+  "source_commit": "c50c146cf192f698d3df37b056b9bf252f5fc753",
+  "notes": "PROC REG with SS1/SS2 and the TEST statements for each predictor subset; statements copied unchanged from the source file, data step as in the source"
+}

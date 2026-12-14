@@ -1,0 +1,39 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data cheese;
+5          input case taste acetic h2s lactic;
+6          cards;
+37         run;
+
+NOTE: The data set WORK.CHEESE has 30 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+38
+39         proc reg data=cheese;
+40         model taste=acetic h2s lactic;
+41         output out=check r=resid;
+42         run;
+43
+44         proc univariate data=check plot normal;
+NOTE: The data set WORK.CHECK has 30 observations and 6 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+45         var resid;
+46         title1 'Problem 3 - Histogram & QQ Plot';
+47         title2 'Sandesh George Oommen';
+48         histogram resid / normal kernel(L=2);
+49         qqplot resid / normal (L=1 mu=est sigma=est);
+50         run;
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.30 seconds
+      cpu time            0.28 seconds
+      
+

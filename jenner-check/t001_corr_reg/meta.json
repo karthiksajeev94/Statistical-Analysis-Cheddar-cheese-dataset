@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_corr_reg",
+  "source_file": "Cheese Analysis.sas",
+  "source_blob_sha": "7d706a3507d812c253cc8837ab64b2416e2efe25",
+  "source_commit": "c50c146cf192f698d3df37b056b9bf252f5fc753",
+  "notes": "PROC CORR and the four PROC REG model statements on the 30-row cheese data; statements copied unchanged from the source file, data step as in the source"
+}
